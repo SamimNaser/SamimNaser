@@ -31,6 +31,9 @@ Alongside software development, I'm exploring AI and workflow automation, experi
 
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
 
 <h2 align="center"><em><b>Tech Stack<b></em></h2>
 <p align="center">
