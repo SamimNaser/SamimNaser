@@ -39,6 +39,8 @@ Alongside software development, I'm exploring AI and workflow automation, experi
 <p align="center">
   <!-- java -->
   <a href="https://www.java.com" target="_blank"><img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white&color=black"/></a>
+  <!-- c -->
+  <a href="https://www.java.com" target="_blank"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white&color=black"/></a>
   <!-- python -->
   <a href="https://www.python.org" target="_blank"><img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white&color=black"/></a>
   <!-- html5 -->
