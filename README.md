@@ -79,6 +79,7 @@ Alongside software development, I'm exploring AI and workflow automation—exper
   <a href="https://www.usebruno.com" target="_blank"><img src="https://img.shields.io/badge/Bruno-000000?style=for-the-badge&logo=bruno&logoColor=white"/></a>
   <a href="https://n8n.io" target="_blank"><img src="https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white"/></a>
   <a href="https://ollama.com" target="_blank"><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/></a>
+  <a href="https://lmstudio.ai" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LM%20Studio-000000?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white"/></a>
   <a href="https://www.figma.com" target="_blank"><img src="https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=white"/></a>
 </p>
 
@@ -92,5 +93,5 @@ Alongside software development, I'm exploring AI and workflow automation—exper
 
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=d4d4d8&height=90&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=90&section=footer" width="100%" alt="Footer wave" />
 </p>
